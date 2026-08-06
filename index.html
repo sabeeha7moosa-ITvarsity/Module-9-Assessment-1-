@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Image Gallery Plus</title>
+    <link rel="stylesheet" href="css/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+    <!--========== HEADER & NAVIGATION ==========-->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand" href="#">Image Gallery Plus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
+                aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <div class="navbar-nav">
+                    <a href="#" class="nav-item nav-link">HOME</a>
+                    <a href="about.html" class="nav-item nav-link">ABOUT</a>
+                    <a href="contact.html" class="nav-item nav-link">CONTACT</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--==================== MAIN CONTENT ====================-->
+    <main>
+
+        <!--========== Carousel / Banner Section ==========-->
+        <div id="carouselImg" class="carousel slide carouselImg" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselImg" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselImg" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselImg" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselImg" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/house.jpg" class="d-block w-100" alt="House in the forest">
+                    <div class="carousel-caption">
+                        <h1>Whispers of the Forest</h1>
+                        <p>Escape into the quiet tranquility of dense pine woods and hidden trails.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/leaves.jpg" class="d-block w-100" alt="Autumn leaves">
+                    <div class="carousel-caption">
+                        <h1>Autumn's Palette</h1>
+                        <p>Experience the vibrant warmth of falling leaves and crisp golden afternoons.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/tulips.jpg" class="d-block w-100" alt="Tulips">
+                    <div class="carousel-caption">
+                        <h1>Blooms in Motion</h1>
+                        <p>Discover the fresh beauty of seasonal gardens captured in full, brilliant colors.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/forest.jpg" class="d-block w-100" alt="Forest">
+                    <div class="carousel-caption">
+                        <h1>Majestic Reflections</h1>
+                        <p>Explore serene mountain lakes and their breathtaking reflections in the wilderness with
+                            crisp alpine horizons.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--========== TEAM / PROFILES SECTION ==========-->
+        <div class="container team">
+            <div class="row">
+                <div class="col-lg-4">
+                    <img src="images/thandi.jpg" class="img-thumbnail rounded-circle" width="160" alt="Thandi">
+                    <h2>Thandi Khumalo</h2>
+                    <p>Forestry Specialist: Passionate about documenting local flora, fauna and forest conservation
+                        projects.</p>
+                    <p><a href="#" class="btn btn-secondary" role="button">View details</a></p>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="images/john.jpg" class="img-thumbnail rounded-circle" width="160" alt="John">
+                    <h2>John Doe</h2>
+                    <p>Landscape Explorer: Travels of the beaten path locations to capture stunning natural scenery.</p>
+                    <p><a href="#" class="btn btn-secondary" role="button">View details</a></p>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="images/sally.jpg" class="img-thumbnail rounded-circle" width="160" alt="Sally">
+                    <h2>Sally Smith</h2>
+                    <p>Botanical Curator: Focuses on seasonal floral displays and intricate plant photography.</p>
+                    <p><a href="#" class="btn btn-secondary" role="button">View details</a></p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!--========== Featurettes Section ==========-->
+        <div class="container">
+
+            <!--========== Feature 1 ==========-->
+            <div class="row">
+                <div class="col-md-7">
+                    <h2 class="feature-heading">First featured item. <span class="text-muted">Captivating in every
+                            detail</span></h2>
+                    <p class="lead">Surround yourself with the beauty of nature's wonders.</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="images/asian-house.jpg" class="bd-placeholder-img bd-placeholder-img-lg img-fluid mx-auto"
+                        alt="Asian House">
+                </div>
+            </div>
+
+            <hr class="section-divider" />
+
+            <!--========== Feature 2 (Reversed Order) ==========-->
+            <div class="row">
+                <div class="col-md-7 order-md-2">
+                    <h2 class="feature-heading">Second featured item. <span class="text-muted">Elevate your
+                            perspective</span></h2>
+                    <p class="lead">Step into the serene world of mountain vistas and alpine lakes.</p>
+                </div>
+                <div class="col-md-5 order-md-1">
+                    <img src="images/woman.jpg" class="bd-placeholder-img bd-placeholder-img-lg img-fluid mx-auto"
+                        alt="Woman">
+                </div>
+            </div>
+
+            <hr class="section-divider" />
+
+            <!--========== Feature 3 ==========-->
+            <div class="row">
+                <div class="col-md-7">
+                    <h2 class="feature-heading">Third featured item. <span class="text-muted">An experience like no
+                            other</span></h2>
+                    <p class="lead">Immerse yourself in the peaceful ambiance of coastal cliffs and crystal-clear
+                        waters.</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="images/boat.jpg" class="bd-placeholder-img bd-placeholder-img-lg img-fluid mx-auto"
+                        alt="Boat">
+                </div>
+            </div>
+
+            <hr class="section-divider" />
+
+        </div>
+
+        <!--========== Footer ==========-->
+        <footer class="container footer-section">
+            <p class="float-right"><a href="#">Back to top</a></p>
+            <p>&copy; 2022-2026 Company, Inc. &middot; <a href="#">Privacy</a> &middot; <a href="#">Terms</a></p>
+        </footer>
+
+    </main>
+
+    <!--========== JavaScript Dependencies ==========-->
+    <script src="js/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
